@@ -1,0 +1,94 @@
+body {
+    background-color: #f0eff2;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #333;
+}
+
+.top {
+    width: 85%;
+    max-width: 750px;
+    margin: 40px auto 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top__line {
+    width: 6px;
+    height: 24px;
+    background: #000;
+    border-radius: 3px;
+}
+
+.top_name {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.container {
+    width: 85%;
+    max-width: 750px;
+    margin: 0 auto 80px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 4px;
+}
+
+.table__head {
+    background: #fff;
+}
+
+.table__head-text {
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #737373;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.table__head-text:first-child {
+    border-top-left-radius: 10px;
+}
+
+.table__head-text:last-child {
+    border-top-right-radius: 10px;
+}
+
+.table__body {
+    background: #fff;
+}
+
+.table__body-text {
+    padding: 16px;
+    font-size: 15px;
+    color: #444;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.table__body:last-child .table__body-text:first-child {
+    border-bottom-left-radius: 10px;
+}
+
+.table__body:last-child .table__body-text:last-child {
+    border-bottom-right-radius: 10px;
+}
+
+.table__body-text:last-child {
+    text-align: center;
+}
+
+.table__body-text a {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.table__body-text a:hover {
+    opacity: 0.7;
+}
+

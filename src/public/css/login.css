@@ -1,0 +1,115 @@
+body {
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+.content__heder h2 {
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.from__group {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.from__group--title {
+    display: flex;
+    flex-direction: column;
+    font:bold;
+    gap: 6px;
+}
+
+.from__text {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.from__input input {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 8px 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.from__input input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.from__error {
+    min-height: 20px;
+    color: #f00;
+    font-size: 16px;
+}
+
+
+.from__button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.from__button-submit {
+    width: 100%;
+    max-width: 750px;
+    height: 45px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.from__button-submit:hover {
+    background-color: #333;
+}
+
+.register {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register a {
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 1540px) {
+    .content {
+        align-items: center;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .form {
+        width: 90%;
+    }
+}

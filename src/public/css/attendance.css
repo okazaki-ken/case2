@@ -1,0 +1,86 @@
+body{
+    background-color: #f0eff2;
+}
+
+.attendance {
+    font-family: "Noto Sans JP", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 200px 20px;
+    text-align: center;
+}
+
+.attendance__status {
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #c8c8c8;    
+    color: #868686;
+    padding: 6px 20px;
+    border-radius: 999px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.attendance__data {
+    font-size: 26px;
+    margin-bottom: 10px;
+    
+}
+
+.attendance__time {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.attendance__button {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 400px;
+}
+
+.attendance__button form {
+    width: 80%;
+    max-width: 180px;
+}
+
+.attendance__button button {
+    width: 80%;
+    height: 45px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.attendance_clock {
+    background-color: #000;
+    color: #fff;
+    border: none;
+}
+
+.attendance_clock:hover {
+    opacity: 0.8;
+}
+
+.attendance_break {
+    background-color: #fff;
+    color: #000;
+    border: none;
+}
+
+.attendance__message{
+    font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+    .attendance__button {
+        flex-direction: column;
+    }
+}

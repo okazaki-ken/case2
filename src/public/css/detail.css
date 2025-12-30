@@ -1,0 +1,125 @@
+body {
+    background-color: #f0eff2;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto 20px;
+}
+
+.top__line {
+    width: 4px;
+    height: 22px;
+    background: #000;
+    margin-right: 12px;
+    border-radius: 2px;
+}
+
+.top_name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.table {
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0 4px;
+}
+
+.table__line {
+    background: #fff;
+    border-radius: 8px;
+}
+
+.table__label {
+    width: 25%;
+    padding: 18px;
+    font-weight: 600;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.table__value {
+    padding: 18px;
+    vertical-align: middle;
+}
+
+.table__input {
+    width: 100%;
+    max-width: 80px;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+    font-size: 15px;
+}
+
+.time-range__separator {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.submit-wrapper,
+.pending-message {
+    max-width: 750px;
+    margin: 60px auto 0;
+    text-align: right;
+}
+
+.submit {
+    background: #000;
+    color: #fff;
+    padding: 10px 26px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.status-box {
+    display: inline-block;
+    background: #696969;
+    color: #fff;
+    padding: 10px 26px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+
+.pending-message {
+    font-weight: bold;
+    color: #d10000;
+}
+
+.error-box{
+    width: 90%;
+    max-width: 750px;
+    margin: 20px auto 0;
+    color:#f00;
+}
+
+@media (max-width: 780px) {
+
+    .submit-wrapper,
+    .pending-message {
+        width: 95%;
+    }
+}

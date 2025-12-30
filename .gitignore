@@ -1,0 +1,15 @@
+# MySQL data (DO NOT COMMIT)
+docker/mysql/data/
+docker/mysql/
+
+# Ignore Laravel vendor & node (if needed)
+src/vendor/
+src/node_modules/
+
+# Ignore env file
+src/.env
+
+# Ignore logs & cache
+src/storage/logs/
+src/storage/framework/cache/
+src/storage/framework/views/

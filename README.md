@@ -95,6 +95,3 @@ Laravel は .env 設定に従って MailHog にメール送信します。
 ## URL
 - 開発環境：http://localhost/
 - phpMyAdmin:：http://localhost:8080/
-
-## 他
-・後ほど追記予定# case2

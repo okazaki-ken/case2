@@ -1,0 +1,56 @@
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.comment {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+a[href^="http://localhost:8025"] {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #e0e0e0;
+    color: #000;
+    border: 1px solid #999;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+a[href^="http://localhost:8025"]:hover {
+    background-color: #d5d5d5;
+}
+
+form {
+    text-align: center;
+}
+
+form button {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #1a73e8;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+form button:hover {
+    opacity: 0.8;
+}

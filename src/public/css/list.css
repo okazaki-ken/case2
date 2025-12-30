@@ -1,0 +1,148 @@
+body {
+    background-color: #f0eff2;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+.top {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top__line {
+    width: 6px;
+    height: 24px;
+    background: #737373;
+    border-radius: 3px;
+}
+
+.top_name {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.approval {
+    width: 90%;
+    max-width: 750px;
+    margin: 10px auto 0;
+    display: flex;
+    gap: 40px;
+}
+
+.approval a {
+    font-size: 15px;
+    color: #000;
+    text-decoration: none;
+}
+
+.approval a.active {
+    color: #000;
+    font-weight: bold;
+}
+
+.tab-link {
+    margin-left: 8px;    
+}
+
+.tab-link:first-child {
+    margin-left: 60px;
+}
+
+.separator-line {
+    width: 100%;
+    max-width: 750px;
+    margin: 10px auto 25px;
+    border-bottom: 1px solid #aaa;
+}
+
+.table {
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0 4px;
+}
+
+.text-left {
+    text-align: left !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.table__head {
+    background: #fff;
+    border-radius: 8px 8px 0 0;
+    color: #737373;
+}
+
+.table__head-text {
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+}
+
+.table__head-text:first-child {
+    border-top-left-radius: 8px;
+}
+
+.table__head-text:last-child {
+    border-top-right-radius: 8px;
+}
+
+.table__body {
+    background: #fff;
+    color: #737373;
+    font-weight: bold;
+}
+
+
+.table__body:last-child .table__body-text:first-child {
+    border-radius: 0 0 0 8px;
+}
+
+.table__body:last-child .table__body-text:last-child {
+    border-radius: 0 0 8px 0;
+}
+
+.table__body-text {
+    padding: 8px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.table__body-text:last-child {
+    border-bottom: none;
+}
+
+.table__body-text a {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.table__body-text a:hover {
+    opacity: 0.7;
+}
+
+/* タブレット */
+@media (max-width: 780px) {
+    .table {
+        width: 95%;
+    }
+
+    .approval {
+        gap: 20px;
+    }
+
+    .table__head-text,
+    .table__body-text {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

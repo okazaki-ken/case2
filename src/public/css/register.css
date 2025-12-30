@@ -1,0 +1,101 @@
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;    
+    min-height: 100vh;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    width: 100%;
+    max-width: 750px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+
+
+.content__heder h2 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form {
+    width: 100%;
+}
+
+.from__group--title {
+    margin-bottom: 25px;
+}
+
+.from__text {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.from__input input {
+    width: 100%;
+    max-width: 100%;
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form__error {
+    height: 18px;
+    font-size: 16px;
+    color: #ff3333;
+    margin-top: 4px;
+}
+
+.from__button {
+    justify-content: center;
+    margin-top: 75px;
+}
+
+.from__button-submit {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.login {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login__text {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 16px;
+}
+
+.login__text:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 20px;
+    }
+}

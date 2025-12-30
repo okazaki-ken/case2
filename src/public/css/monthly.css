@@ -1,0 +1,186 @@
+body {
+    background-color: #f0eff2;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container,.table {
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
+        'Yu Gothic', 'Meiryo',
+        sans-serif;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    margin: 40px auto 30px;
+    width: 85%;
+    max-width: 800px;
+}
+
+.top__line {
+    color: #000;
+    position: relative;
+        width: 6px;
+        height: 28px;
+        background-color: #000;
+        margin-right: 10px;
+}
+
+.top_name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+}
+
+.container {
+    width: 85%;
+    max-width: 800px;
+    margin: 0 auto 80px;
+}
+
+.container__bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    padding: 16px 24px;
+}
+
+.container__bar-text{
+    font-size: 18px;
+    color: #737373;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+    color: #000;
+}
+
+h2 img {
+    margin: 0 10px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 5px;
+    background-color: transparent;
+    margin-top: 24px;
+}
+
+.table__body-date {
+    text-align: left !important;
+    padding-left: 50px !important;
+    width: 180px;
+}
+
+
+.table__head {
+    background-color: #fff;
+}
+
+.table__head-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 0;
+    color: #737373;
+    border-bottom: 1px solid #f4f4f7;
+}
+
+.table__head:first-child th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.table__head:first-child th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.table__body {
+    background-color: #fff;
+}
+
+.table__body-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 0;
+    color: #737373;
+    border-bottom: 0.5px solid #f4f4f7;
+}
+
+.table__body:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.table__body:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+.table__body:hover {
+    background-color: #fafafa;
+    transition: 0.2s ease;
+}
+
+.csv-wrapper {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.csv {
+    max-width: 180px;
+    text-align: center;
+    margin: 20px 0px;
+    background: #000;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+    .top {
+        width: 90%;
+        margin: 30px auto 20px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .table__head-text,
+    .table__body-text {
+        font-size: 12px;
+        padding: 10px 0;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+}
